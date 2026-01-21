@@ -1,0 +1,54 @@
+@font-face {
+    font-family: china-light;
+    src: url(NeueMachina-Light.otf);
+}
+@font-face {
+    font-family: china-regular;
+    src: url(NeueMachina-Regular.otf);
+}
+@font-face {
+    font-family: china-ultrabold;
+    src: url(NeueMachina-Ultrabold.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: china-regular;
+}
+html,
+body{
+    width: 100%;
+    height: 100%;
+}
+body{
+    background-color: #111;
+}
+.page1,
+.page2,
+.page3{
+    width: 100%;
+    height: 70vh;
+}
+
+.move{
+    display: flex;
+    padding: 3vw 0;
+    overflow: hidden;
+    background-color: #D9FF06;
+}
+.marque{
+   display: flex;
+   gap: 2vw;
+   align-items: center;
+   flex-shrink: 0;
+   padding: 0 1.5vw;
+   transform: translateX(-100%);
+}
+.marque h1{
+    font-size: 5vw;
+}
+.marque img{
+    width: 5vw;
+}
